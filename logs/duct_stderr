@@ -1,0 +1,119 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-23 14:19:13,189 [    INFO] Validating 87 files
+2026-12-23 14:19:24,122 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:19:24,733 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:19:24,743 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:19:24,963 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:19:25,267 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:19:25,310 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:19:25,400 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:19:25,426 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:19:29,216 [    INFO] [1/87] sub-F136/sub-F136_ses-F136_image.nwb: 1 issue
+2026-12-23 14:19:30,085 [    INFO] [2/87] sub-FB2318/sub-FB2318_ses-FB2318-whisker_image.nwb: 1 issue
+2026-12-23 14:19:30,227 [    INFO] [3/87] sub-ID23/sub-ID23_ses-ID23-20201013_image.nwb: 1 issue
+2026-12-23 14:19:30,556 [    INFO] [4/87] sub-FB2318/sub-FB2318_ses-FB2318-baseline_image.nwb: 1 issue
+2026-12-23 14:19:30,614 [    INFO] [5/87] sub-FB2360/sub-FB2360_ses-FB2360-Hypercapnia_image.nwb: 1 issue
+2026-12-23 14:19:30,724 [    INFO] [6/87] sub-FB2360/sub-FB2360_ses-FB2360-Hyperoxia_image.nwb: 1 issue
+2026-12-23 14:19:30,936 [    INFO] [7/87] sub-FB2314/sub-FB2314_ses-FB2314-baseline-awake_image.nwb: 1 issue
+2026-12-23 14:19:32,967 [    INFO] [8/87] sub-FB2358/sub-FB2358_ses-FB2358_image.nwb: 1 issue
+2026-12-23 14:19:36,339 [    INFO] [9/87] sub-leica191115-A1/sub-leica191115-A1_ses-leica191115-A1-KX_image.nwb: 1 issue
+2026-12-23 14:19:36,382 [    INFO] [10/87] sub-leica191115-A1/sub-leica191115-A1_ses-leica191115-A1-awake_image.nwb: 1 issue
+2026-12-23 14:19:37,837 [    INFO] [11/87] sub-FB2314/sub-FB2314_ses-FB2314-baseline-iso_image.nwb: 1 issue
+2026-12-23 14:19:39,452 [    INFO] [12/87] sub-ID26/sub-ID26_ses-ID26-20201020_image.nwb: 1 issue
+2026-12-23 14:19:39,599 [    INFO] [13/87] sub-FB2312/sub-FB2312_ses-FB2312-baseline-iso_image.nwb: 1 issue
+2026-12-23 14:19:41,003 [    INFO] [14/87] sub-nm200420-A1/sub-nm200420-A1_ses-nm200420-A1_image.nwb: OK
+2026-12-23 14:19:41,664 [    INFO] [15/87] sub-ID20/sub-ID20_ses-ID20-20201013_image.nwb: 1 issue
+2026-12-23 14:19:41,866 [    INFO] [16/87] sub-FB2312/sub-FB2312_ses-FB2312-baseline-awake_image.nwb: 1 issue
+2026-12-23 14:19:42,657 [    INFO] [17/87] sub-nm200109-A3/sub-nm200109-A3_ses-nm200109-A3-awake_image.nwb: OK
+2026-12-23 14:19:43,040 [    INFO] [18/87] sub-FB2411/sub-FB2411_ses-FB2411_image.nwb: 1 issue
+2026-12-23 14:19:43,231 [    INFO] [19/87] sub-FB2352/sub-FB2352_ses-FB2352_image.nwb: 2 issues
+2026-12-23 14:19:44,201 [    INFO] [20/87] sub-nm200109-A3/sub-nm200109-A3_ses-nm200109-A3-KX_image.nwb: OK
+2026-12-23 14:19:47,823 [    INFO] [21/87] sub-M189/sub-M189_ses-M189_image.nwb: 1 issue
+2026-12-23 14:19:49,235 [    INFO] [22/87] sub-M443/sub-M443_ses-M443_image.nwb: 1 issue
+2026-12-23 14:19:50,266 [    INFO] [23/87] sub-M441/sub-M441_ses-M441_image.nwb: 1 issue
+2026-12-23 14:19:51,583 [    INFO] [24/87] sub-ID25/sub-ID25_ses-ID25-20201020_image.nwb: 1 issue
+2026-12-23 14:19:52,309 [    INFO] [25/87] sub-FB2319/sub-FB2319_ses-FB2319-baseline_image.nwb: 1 issue
+2026-12-23 14:19:52,591 [    INFO] [26/87] sub-FB2319/sub-FB2319_ses-FB2319-whisker_image.nwb: 1 issue
+2026-12-23 14:19:52,595 [    INFO] [27/87] sub-nm190819/sub-nm190819_ses-nm190819_image.nwb: OK
+2026-12-23 14:19:52,720 [    INFO] [28/87] sub-ID03-Geriatric/sub-ID03-Geriatric_ses-ID03-20201204_image.nwb: 1 issue
+2026-12-23 14:19:54,816 [    INFO] [29/87] sub-nm190910/sub-nm190910_ses-nm190910-01001_image.nwb: 1 issue
+2026-12-23 14:19:55,725 [    INFO] [30/87] sub-FB2356/sub-FB2356_ses-FB2356_image.nwb: 1 issue
+2026-12-23 14:19:56,753 [    INFO] [31/87] sub-nm190910/sub-nm190910_ses-nm190910-01002_image.nwb: 1 issue
+2026-12-23 14:19:56,854 [    INFO] [32/87] sub-ID403/sub-ID403_ses-M403-03-baseline-iso_image.nwb: 1 issue
+2026-12-23 14:19:58,092 [    INFO] [33/87] sub-ID403/sub-ID403_ses-M403-01-baseline-awake_image.nwb: 1 issue
+2026-12-23 14:20:00,447 [    INFO] [34/87] sub-nm190912-A1/sub-nm190912-A1_ses-nm190912_image.nwb: OK
+2026-12-23 14:20:01,019 [    INFO] [35/87] sub-ID14/sub-ID14_ses-ID14-20200929_image.nwb: 1 issue
+2026-12-23 14:20:05,000 [    INFO] [36/87] sub-FB2359/sub-FB2359_ses-FB2359-Hypercapnia_image.nwb: 1 issue
+2026-12-23 14:20:05,249 [    INFO] [37/87] sub-FB2354/sub-FB2354_ses-FB2354_image.nwb: 2 issues
+2026-12-23 14:20:05,312 [    INFO] [38/87] sub-FB2315/sub-FB2315_ses-FB2315-baseline-iso_image.nwb: 1 issue
+2026-12-23 14:20:05,571 [    INFO] [39/87] sub-FB2315/sub-FB2315_ses-FB2315-baseline-awake_image.nwb: 1 issue
+2026-12-23 14:20:05,593 [    INFO] [40/87] sub-FB239/sub-FB239_ses-FB239_image.nwb: 1 issue
+2026-12-23 14:20:06,739 [    INFO] [41/87] sub-FB2359/sub-FB2359_ses-FB2359-Hyperoxia_image.nwb: 1 issue
+2026-12-23 14:20:09,950 [    INFO] [42/87] sub-FB2361/sub-FB2361_ses-FB2361_image.nwb: 1 issue
+2026-12-23 14:20:12,516 [    INFO] [43/87] sub-nm200330-A2/sub-nm200330-A2_ses-nm200330-A2-awake_image.nwb: 1 issue
+2026-12-23 14:20:12,843 [    INFO] [44/87] sub-nm200330-A2/sub-nm200330-A2_ses-nm200330-A2-KX_image.nwb: 1 issue
+2026-12-23 14:20:13,106 [    INFO] [45/87] sub-nm200423-A2/sub-nm200423-A2_ses-nm200423-A2-awake_image.nwb: 1 issue
+2026-12-23 14:20:14,720 [    INFO] [46/87] sub-nm200423-A2/sub-nm200423-A2_ses-nm200423-A2-KX_image.nwb: 1 issue
+2026-12-23 14:20:17,982 [    INFO] [47/87] sub-FB2353/sub-FB2353_ses-FB2353_image.nwb: 2 issues
+2026-12-23 14:20:18,379 [    INFO] [48/87] sub-FB2357/sub-FB2357_ses-FB2357_image.nwb: 1 issue
+2026-12-23 14:20:18,461 [    INFO] [49/87] sub-ID02-Geriatric/sub-ID02-Geriatric_ses-ID02-20201204_image.nwb: 1 issue
+2026-12-23 14:20:19,368 [    INFO] [50/87] sub-FB2364/sub-FB2364_ses-FB2364_image.nwb: 2 issues
+2026-12-23 14:20:20,898 [    INFO] [51/87] sub-M444/sub-M444_ses-M444_image.nwb: 1 issue
+2026-12-23 14:20:21,126 [    INFO] [52/87] sub-ID01-Geriatric/sub-ID01-Geriatric_ses-ID01-20201204_image.nwb: 1 issue
+2026-12-23 14:20:21,515 [    INFO] [53/87] sub-F134/sub-F134_ses-F134_image.nwb: 1 issue
+2026-12-23 14:20:22,477 [    INFO] [54/87] sub-ID402/sub-ID402_ses-M402-03-baseline-iso_image.nwb: 1 issue
+2026-12-23 14:20:22,566 [    INFO] [55/87] sub-ID402/sub-ID402_ses-M402-01-baseline-awake_image.nwb: 1 issue
+2026-12-23 14:20:27,314 [    INFO] [56/87] sub-nm190906/sub-nm190906_ses-nm190906_image.nwb: 1 issue
+2026-12-23 14:20:27,700 [    INFO] [57/87] sub-M442/sub-M442_ses-M442_image.nwb: 1 issue
+2026-12-23 14:20:28,269 [    INFO] [58/87] sub-FB2316/sub-FB2316_ses-FB2316-whisker_image.nwb: 1 issue
+2026-12-23 14:20:28,510 [    INFO] [59/87] sub-ID13/sub-ID13_ses-ID13-20200917_image.nwb: 1 issue
+2026-12-23 14:20:28,884 [    INFO] [60/87] sub-FB2316/sub-FB2316_ses-FB2316-baseline_image.nwb: 1 issue
+2026-12-23 14:20:28,919 [    INFO] [61/87] sub-nm200113-A1/sub-nm200113-A1_ses-nm200113-A1-awake_image.nwb: 1 issue
+2026-12-23 14:20:30,275 [    INFO] [62/87] sub-nm200113-A1/sub-nm200113-A1_ses-nm200113-A1-KX_image.nwb: 1 issue
+2026-12-23 14:20:30,542 [    INFO] [63/87] sub-FB2328/sub-FB2328_ses-FB2328_image.nwb: 1 issue
+2026-12-23 14:20:33,879 [    INFO] [64/87] sub-ID400/sub-ID400_ses-M400-01-baseline-awake_image.nwb: 1 issue
+2026-12-23 14:20:34,107 [    INFO] [65/87] sub-ID400/sub-ID400_ses-M400-03-baseline-iso_image.nwb: 1 issue
+2026-12-23 14:20:35,146 [    INFO] [66/87] sub-FB237/sub-FB237_ses-FB237_image.nwb: 1 issue
+2026-12-23 14:20:35,793 [    INFO] [67/87] sub-F120/sub-F120_ses-F120_image.nwb: 1 issue
+2026-12-23 14:20:36,480 [    INFO] [68/87] sub-leica191118-A2/sub-leica191118-A2_ses-leica191118-A2-awake_image.nwb: 1 issue
+2026-12-23 14:20:36,818 [    INFO] [69/87] sub-leica191118-A2/sub-leica191118-A2_ses-leica191118-A2-KX_image.nwb: 1 issue
+2026-12-23 14:20:39,813 [    INFO] [70/87] sub-ID18/sub-ID18_ses-ID18-20201008_image.nwb: 1 issue
+2026-12-23 14:20:40,214 [    INFO] [71/87] sub-FB2362/sub-FB2362_ses-FB2362_image.nwb: 1 issue
+2026-12-23 14:20:43,223 [    INFO] [72/87] sub-nm200417-A2/sub-nm200417-A2_ses-nm200417-A2-KX_image.nwb: 1 issue
+2026-12-23 14:20:43,308 [    INFO] [73/87] sub-nm200417-A2/sub-nm200417-A2_ses-nm200417-A2-awake_image.nwb: 1 issue
+2026-12-23 14:20:43,315 [    INFO] [74/87] sub-nm190823/sub-nm190823_ses-nm190823_image.nwb: OK
+2026-12-23 14:20:45,029 [    INFO] [75/87] sub-FB2311/sub-FB2311_ses-FB2311-baseline_image.nwb: 1 issue
+2026-12-23 14:20:45,329 [    INFO] [76/87] sub-FB2311/sub-FB2311_ses-FB2311-whisker_image.nwb: 1 issue
+2026-12-23 14:20:46,251 [    INFO] [77/87] sub-FB2355/sub-FB2355_ses-FB2355_image.nwb: 2 issues
+2026-12-23 14:20:47,813 [    INFO] [78/87] sub-ID401/sub-ID401_ses-M401-01-baseline-awake_image.nwb: 1 issue
+2026-12-23 14:20:49,338 [    INFO] [79/87] sub-FB2317/sub-FB2317_ses-FB2317-whisker_image.nwb: 1 issue
+2026-12-23 14:20:49,506 [    INFO] [80/87] sub-FB2317/sub-FB2317_ses-FB2317-baseline_image.nwb: 1 issue
+2026-12-23 14:20:51,236 [    INFO] [81/87] sub-ID401/sub-ID401_ses-M401-03-baseline-iso_image.nwb: 1 issue
+2026-12-23 14:20:52,502 [    INFO] [82/87] sub-nm190911-A1/sub-nm190911-A1_ses-nm190911_image.nwb: 1 issue
+2026-12-23 14:20:53,856 [    INFO] [83/87] sub-FB238/sub-FB238_ses-FB238_image.nwb: 1 issue
+2026-12-23 14:20:53,964 [    INFO] [84/87] sub-nm200416-A1/sub-nm200416-A1_ses-nm200416-A1-awake_image.nwb: 1 issue
+2026-12-23 14:20:54,000 [    INFO] [85/87] sub-nm200416-A1/sub-nm200416-A1_ses-nm200416-A1-KX_image.nwb: 1 issue
+2026-12-23 14:20:56,252 [    INFO] [86/87] sub-FB2320/sub-FB2320_ses-FB2320-whisker_image.nwb: 1 issue
+2026-12-23 14:20:58,647 [    INFO] [87/87] sub-FB2320/sub-FB2320_ses-FB2320-baseline_image.nwb: 1 issue
+2026-12-23 14:21:00,283 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 173
+By severity:
+  WARNING: 86
+  INFO: 87
+By validator:
+  dandi: 87
+  nwbinspector: 86
+By standard:
+  DANDI-LAYOUT: 87
+  N/A: 86
+2026-12-23 14:21:00,284 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.19.11Z-3897.log
+2026-12-23 14:21:01,276 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.21.01Z-24359.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
